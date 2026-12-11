@@ -12,8 +12,8 @@ import os
 
 EXCUSE = (
     "It works on my machine \u2014 because only my machine has the "
-    "undocumented env var, the cache from Tuesday, and a timezone where "
-    "the deadline hasn't happened. The CEO saw the demo."
+    "undocumented env var from 2019, the cache from Tuesday, and a timezone where "
+    "the deadline hasn't happened. The CEO saw the demo and clapped."
 )
 
 MAX_CHARS = 200
